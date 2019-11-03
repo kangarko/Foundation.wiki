@@ -1,0 +1,1 @@
+© MineAcademy.org
