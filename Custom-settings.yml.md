@@ -2,7 +2,7 @@ By default, we include SimpleSettings class that will make it easy for you to cr
 
 It is not necessary to use this class if you want to create your plugin with Foundation.
 
-Classes we discuss:
+**Classes we discuss in this article**:
 * [SimpleSettings.java](https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/settings/SimpleSettings.java)
 * [YamlStaticConfig.java](https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/settings/YamlStaticConfig.java)
 * [YamlConfig.java](https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/settings/YamlConfig.java) (indirectly)
