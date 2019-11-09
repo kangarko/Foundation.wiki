@@ -12,3 +12,8 @@ You can customize the material and the title of the Nether Star button used as i
 
 ![b](https://i.imgur.com/rCBedwy.png)
 
+## Using settings files in menus
+
+Here is an example on how you can link the info button description directly to what you have in your settings file:
+
+![a](https://i.imgur.com/kzbzrNi.png)
