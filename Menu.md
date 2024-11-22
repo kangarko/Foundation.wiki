@@ -1,7 +1,7 @@
 Here are some commonly asked questions about menus. For a more in-depth training, see https://mineacademy.org/project-orion
 
 ## My buttons do not work! (Read this if you are overriding getItemAt() - especially if multiple buttons have the same material)
-See https://github.com/kangarko/Foundation/issues/336#issuecomment-2493282675 for explainer and how to fix.
+See https://github.com/kangarko/Foundation/issues/336#issuecomment-2493282675 for explainer and how to fix it.
 
 ## Customize ButtonReturnBack, ButtonRemove and Button's material, title and lore (i.e. changing the Door icon in ButtonReturnBack)
 Use static methods as shown below in your onPluginStart() method, or before the button is instantiated.
