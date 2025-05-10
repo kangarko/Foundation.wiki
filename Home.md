@@ -1,5 +1,3 @@
-Welcome to the Foundation wiki!
+See [this link](https://deepwiki.com/kangarko/Foundation) for a comprehensive Foundation wiki and sample usage.
 
-If you want to learn how to code your own Minecraft plugins and build advanced servers from the ground up, visit [MineAcademy](https://bit.ly/3Jn9S0U) to get our course.
-
-This wiki only contains specific information and help received from the students of MineAcademy.
+If you are looking to learn Java skills and develop your own Minecraft plugins, check out my online training at [mineacademy.org](https://mineacademy.org)
